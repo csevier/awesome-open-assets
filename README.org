@@ -46,6 +46,7 @@ If you like the project, consider [[https://www.paypal.com/donate/?business=MCQ4
 - [[https://sites.google.com/view/goofbox/][GoofBox]] (I rotoscope old cartoons)
 - [[https://www.google.com/webhp?tbo=p&tbm=bks&tbs=,bkv:f,cdr:1,cd_max:Dec+31_2+1926&num=10&zx=1763521442662&no_sw_cr=1][Google Books with Special Filter For Release before 1927]]
 - [[https://www.hathitrust.org/][HathiTrust]]
+- [[https://mint.gg/free-3d-models][Mint Free 3D Models]] (8,573+ CC0 1.0 GLB 3D models)
 - [[https://archive.org/][Internet Archive]]
 - [[https://itch.io/game-assets/free][Itch.io Free Assets]]
 - [[https://www.kenney.nl/][Kenney]]
